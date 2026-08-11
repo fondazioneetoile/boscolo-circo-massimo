@@ -1,0 +1,14 @@
+{
+  "seo": {
+    "title": "Lieu de Mariage de Luxe à Rome | Boscolo Circo Massimo",
+    "description": "Vous rêvez de vous marier en Italie? Le Boscolo Circo Massimo est le lieu de mariage le plus exclusif au cœur de la Rome antique.",
+    "keywords": "lieu de mariage rome, se marier à rome, mariage de luxe italie, villa mariage rome, organisation mariage rome"
+  },
+  "nav": { "home": "ACCUEIL", "eventi": "ÉVÉNEMENTS", "museo": "MUSÉE", "showcooking": "SHOWCOOKING", "contatti": "CONTACT" },
+  "hero1": { "h1": "Votre Mariage Exclusif au Cœur de Rome", "p": "Découvrez la magie de célébrer le plus beau jour de votre vie là où Rome est née." },
+  "hero2": { "h2": "L'Art de la Réception Nuptiale", "p": "Des grands banquets aux spectaculaires showcookings en direct pour vos invités." },
+  "hero3": { "h2": "Se Marier avec Vue sur le Mont Palatin", "p": "Notre terrasse panoramique offre une vue imprenable sur les ruines impériales." },
+  "hero4": { "h2": "Une Villa Historique en Exclusivité", "p": "Vivez votre journée spéciale en toute intimité. Un lieu de luxe entièrement à votre disposition." },
+  "hero5": { "h2": "Cérémonie, Réception et Soirée", "p": "De l'échange des vœux jusqu'à la fête nocturne. Le romantisme absolu." },
+  "hero6": { "h2": "Un Rêve Éveillé", "p": "La coupe du gâteau de mariage sous le ciel étoilé de Rome.", "cta": "COMMENCEZ À RÊVER" }
+}

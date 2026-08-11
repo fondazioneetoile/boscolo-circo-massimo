@@ -1,0 +1,17 @@
+{
+  "seo": {
+    "title": "Location per Matrimoni a Roma Centro | Boscolo Circo Massimo",
+    "description": "Cerchi una location esclusiva e mozzafiato? Boscolo Circo Massimo è la cornice perfetta per un ricevimento di matrimonio nel cuore di Roma.",
+    "keywords": "location matrimoni roma, dove sposarsi a roma, ricevimento matrimonio roma, villa matrimoni roma centro, location eventi roma"
+  },
+  "nav": { "home": "HOME", "eventi": "EVENTI", "museo": "MUSEO", "showcooking": "SHOWCOOKING", "contatti": "CONTATTI" },
+  "hero1": {
+    "h1": "Il Tuo Matrimonio Esclusivo al Centro di Roma",
+    "p": "Scopri la magia di organizzare il tuo giorno più bello dove nacque Roma. Circondati dall'eleganza senza tempo di una location mozzafiato."
+  },
+  "hero2": { "h2": "L'Arte del Ricevimento Nuziale", "p": "Dai grandiosi banchetti nuziali agli spettacolari showcooking dal vivo, rendiamo le tue nozze un trionfo di gusto ed eleganza." },
+  "hero3": { "h2": "Sposarsi con Vista sul Palatino", "p": "La nostra terrazza panoramica offre una vista senza eguali direttamente sulle rovine imperiali." },
+  "hero4": { "h2": "Una Dimora Storica in Esclusiva", "p": "Vivi il tuo giorno speciale in totale privacy. Avere un'intera struttura di lusso a completa disposizione." },
+  "hero5": { "h2": "Rito, Ricevimento e Party", "p": "Dallo scambio delle promesse al party serale. Curiamo ogni dettaglio del tuo matrimonio a Roma centro." },
+  "hero6": { "h2": "Un Sogno ad Occhi Aperti", "p": "Il taglio della torta nuziale avvolti dalla magia del Palatino. Il lieto fine perfetto.", "cta": "INIZIA A SOGNARE" }
+}

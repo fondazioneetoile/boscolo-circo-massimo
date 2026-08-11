@@ -1,0 +1,14 @@
+{
+  "seo": {
+    "title": "Exklusive Hochzeitslocation in Rom | Boscolo Circo Massimo",
+    "description": "Planen Sie Ihre Hochzeit in Italien? Entdecken Sie die luxuriöseste Hochzeitslocation im Herzen Roms, mit Blick auf den Palatin.",
+    "keywords": "hochzeit in rom location, heiraten in rom, hochzeitslocation italien, exklusive hochzeit rom, heiraten in italien"
+  },
+  "nav": { "home": "START", "eventi": "EVENTS", "museo": "MUSEUM", "showcooking": "SHOWCOOKING", "contatti": "KONTAKT" },
+  "hero1": { "h1": "Ihre Exklusive Traumhochzeit in Rom", "p": "Entdecken Sie die Magie, Ihren besonderen Tag dort zu feiern, wo Rom geboren wurde." },
+  "hero2": { "h2": "Die Kunst des Hochzeitsempfangs", "p": "Verwöhnen Sie Ihre Gäste mit grandiosen Hochzeitsbanketten und Live-Showcooking." },
+  "hero3": { "h2": "Heiraten mit Blick auf den Palatin", "p": "Unsere Panorama-Terrasse bietet einen unvergleichlichen Blick über die kaiserlichen Ruinen." },
+  "hero4": { "h2": "Eine Historische Villa Ganz Für Sie", "p": "Erleben Sie Ihren besonderen Tag in völliger Privatsphäre." },
+  "hero5": { "h2": "Zeremonie, Empfang und Party", "p": "Vom Eheversprechen bis zur Abendparty. Wir kümmern uns um jedes Detail." },
+  "hero6": { "h2": "Ein Wahrgewordener Traum", "p": "Der Anschnitt der Hochzeitstorte, umgeben von der Magie des antiken Roms.", "cta": "FANG AN ZU TRÄUMEN" }
+}

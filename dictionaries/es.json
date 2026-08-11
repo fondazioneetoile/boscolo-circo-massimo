@@ -1,0 +1,14 @@
+{
+  "seo": {
+    "title": "Lugar Exclusivo para Bodas en Roma | Boscolo Circo Massimo",
+    "description": "¿Buscas casarte en Italia? Boscolo Circo Massimo es la villa perfecta para una boda de destino inolvidable en el centro de Roma.",
+    "keywords": "lugares para bodas en roma, casarse en roma, bodas de destino italia, villa para bodas roma, matrimonio exclusivo roma"
+  },
+  "nav": { "home": "INICIO", "eventi": "EVENTOS", "museo": "MUSEO", "showcooking": "SHOWCOOKING", "contatti": "CONTACTO" },
+  "hero1": { "h1": "Tu Boda Exclusiva en el Centro de Roma", "p": "Descubre la magia de organizar tu gran día donde nació Roma." },
+  "hero2": { "h2": "El Arte de la Recepción Nupcial", "p": "Deleita a tus invitados con una experiencia culinaria de primer nivel." },
+  "hero3": { "h2": "Casarse con Vistas al Palatino", "p": "Nuestra terraza panorámica ofrece una vista inigualable directamente sobre las ruinas." },
+  "hero4": { "h2": "Una Villa Histórica en Exclusividad", "p": "Vive tu día especial en total privacidad." },
+  "hero5": { "h2": "Ceremonia, Recepción y Fiesta", "p": "Desde el intercambio de votos hasta la fiesta nocturna en Roma." },
+  "hero6": { "h2": "Un Sueño Hecho Realidad", "p": "El corte del pastel de bodas envueltos por la magia de la ciudad eterna.", "cta": "EMPIEZA A SOÑAR" }
+}
