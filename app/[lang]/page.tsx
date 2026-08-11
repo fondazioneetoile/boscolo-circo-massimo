@@ -1,15 +1,58 @@
 import { getDictionary, Locale } from '@/getDictionary';
+import Link from 'next/link'; // IMPORTANTE: Usiamo il Link di Next.js per la super velocità
+import { Metadata } from 'next';
 
-// METADATI SEO DINAMICI (Pescano le Keyword dal JSON della lingua scelta!)
-export async function generateMetadata({ params: { lang } }: { params: { lang: Locale } }) {
+// =========================================
+// SUPER SCUDO SEO DINAMICO
+// =========================================
+export async function generateMetadata({ params: { lang } }: { params: { lang: Locale } }): Promise<Metadata> {
   const dict = await getDictionary(lang);
+  
+  // Definiamo l'URL base (l'inglese va sulla root, le altre nelle sottocartelle)
+  const baseUrl = "https://www.romeweddingvenue.com";
+  const urlPath = lang === 'en' ? '' : `/${lang}`;
+  const fullUrl = `${baseUrl}${urlPath}`;
+
+  // Mappatura automatica delle localizzazioni per i social (Facebook, WhatsApp)
+  const ogLocales: Record<string, string> = {
+    en: 'en_US',
+    it: 'it_IT',
+    de: 'de_DE',
+    fr: 'fr_FR',
+    es: 'es_ES',
+    ja: 'ja_JP'
+  };
+
   return {
     title: dict.seo.title,
     description: dict.seo.description,
     keywords: dict.seo.keywords,
+    openGraph: {
+      title: dict.seo.title,
+      description: dict.seo.description,
+      url: fullUrl,
+      siteName: "Rome Wedding Venue",
+      locale: ogLocales[lang] || 'en_US',
+      type: "website",
+    },
+    // IL VERO MOTORE GLOBALE: Hreflang automatico per tutte le 6 lingue!
+    alternates: {
+      canonical: fullUrl,
+      languages: {
+        'en-US': `${baseUrl}`,
+        'it-IT': `${baseUrl}/it`,
+        'de-DE': `${baseUrl}/de`,
+        'fr-FR': `${baseUrl}/fr`,
+        'es-ES': `${baseUrl}/es`,
+        'ja-JP': `${baseUrl}/ja`,
+      },
+    },
   };
 }
 
+// =========================================
+// LA PAGINA
+// =========================================
 export default async function Home({ params: { lang } }: { params: { lang: Locale } }) {
   const dict = await getDictionary(lang);
 
@@ -23,31 +66,28 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
       >
         <div className="absolute inset-0 bg-black/50 z-0"></div>
 
-        <header className="relative z-10 w-full flex items-center justify-between px-8 py-6">
+        <header className="relative z-10 w-full flex items-center justify-between px-4 md:px-8 py-4 md:py-6">
           
-          {/* SELETTORE MULTILINGUA (Elegante e minimale) */}
-          <div className="w-1/4 flex justify-start gap-3 text-white/70 text-xs font-bold tracking-widest">
-            <a href="/it" className={lang === 'it' ? 'text-orange-500' : 'hover:text-white'}>IT</a>
-            <a href="/en" className={lang === 'en' ? 'text-orange-500' : 'hover:text-white'}>EN</a>
-            <a href="/de" className={lang === 'de' ? 'text-orange-500' : 'hover:text-white'}>DE</a>
-            <a href="/fr" className={lang === 'fr' ? 'text-orange-500' : 'hover:text-white'}>FR</a>
-            <a href="/es" className={lang === 'es' ? 'text-orange-500' : 'hover:text-white'}>ES</a>
-            <a href="/ja" className={lang === 'ja' ? 'text-orange-500' : 'hover:text-white'}>JA</a>
+          {/* SELETTORE MULTILINGUA (Ottimizzato con Link) */}
+          <div className="w-auto md:w-1/4 flex justify-start gap-2 md:gap-3 text-white/70 text-xs font-bold tracking-widest">
+            <Link href="/it" className={`transition ${lang === 'it' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>IT</Link>
+            <Link href="/en" className={`transition ${lang === 'en' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>EN</Link>
+            <Link href="/de" className={`transition ${lang === 'de' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>DE</Link>
+            <Link href="/fr" className={`transition ${lang === 'fr' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>FR</Link>
+            <Link href="/es" className={`transition ${lang === 'es' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>ES</Link>
+            <Link href="/ja" className={`transition ${lang === 'ja' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>JA</Link>
           </div>
 
-          {/* MENU TRADOTTO DINAMICAMENTE */}
-          <nav className="w-2/4 flex items-center justify-center gap-10 text-white font-bold text-base tracking-widest">
-            <a href={`/${lang}/`} className="text-orange-500 hover:text-white transition">{dict.nav.home}</a>
-            <a href={`/${lang}/eventi`} className="hover:text-orange-500 transition">{dict.nav.eventi}</a>
-            <img src="/logo.png" alt={dict.seo.title} className="h-24 mx-4" />
-            <a href={`/${lang}/museo`} className="hover:text-orange-500 transition">{dict.nav.museo}</a>
-            <a href={`/${lang}/showcooking`} className="hover:text-orange-500 transition">{dict.nav.showcooking}</a>
-          </nav>
+          {/* LOGO CENTRALE */}
+          <div className="flex w-auto md:w-2/4 justify-center">
+            <img src="/logo.png" alt={dict.seo.title} className="h-16 md:h-24 mx-4" />
+          </div>
 
-          <div className="w-1/4 flex justify-end">
-            <a href={`/${lang}/contatti`} className="bg-orange-500 text-white text-sm font-bold py-3 px-8 rounded-full hover:bg-orange-600 transition">
+          {/* PULSANTE CONTATTI */}
+          <div className="w-auto md:w-1/4 flex justify-end">
+            <Link href={`/${lang}/contatti`} className="bg-orange-500 text-white text-xs md:text-sm font-bold py-2 md:py-3 px-5 md:px-8 rounded-full hover:bg-orange-600 transition shadow-lg">
               {dict.nav.contatti}
-            </a>
+            </Link>
           </div>
         </header>
 
@@ -104,14 +144,36 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
         <div className="relative z-10 text-center px-4 max-w-4xl flex flex-col items-center">
           <h2 className="text-white text-4xl md:text-5xl font-bold mb-6 tracking-tight drop-shadow-lg leading-tight">{dict.hero6.h2}</h2>
           <p className="text-gray-200 text-lg md:text-xl leading-relaxed mb-10 drop-shadow-md">{dict.hero6.p}</p>
-          <div className="flex gap-4">
-            <a href={`/${lang}/contatti`} className="bg-orange-500 text-white font-bold py-4 px-12 rounded-full hover:bg-orange-600 hover:scale-105 transition transform duration-300 shadow-xl">
+          <div className="flex gap-4 mt-4">
+            <Link href={`/${lang}/contatti`} className="bg-orange-500 text-white font-bold py-4 px-12 rounded-full hover:bg-orange-600 hover:scale-105 transition transform duration-300 shadow-xl">
               {dict.hero6.cta}
-            </a>
+            </Link>
           </div>
         </div>
       </section>
 
+      {/* =========================================
+          DATI STRUTTURATI JSON-LD (SEO DINAMICA)
+          ========================================= */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "EventVenue",
+            "name": "Rome Wedding Venue - Boscolo Circo Massimo",
+            "description": dict.seo.description,
+            "url": `https://www.romeweddingvenue.com${lang === 'en' ? '' : `/${lang}`}`,
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Via dei Cerchi, 87",
+              "addressLocality": "Roma",
+              "postalCode": "00186",
+              "addressCountry": "IT"
+            }
+          })
+        }}
+      />
     </main>
   );
 }

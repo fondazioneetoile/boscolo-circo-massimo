@@ -1,10 +1,27 @@
 import { Metadata } from 'next';
 
-// 1. I METADATI SEO: Arricchiti con Palatino e Circo Massimo
+// =========================================
+// LO SCUDO SEO: Metadati ottimizzati per Google Italia + Hreflang
+// =========================================
 export const metadata: Metadata = {
-  title: "Location per Matrimoni a Roma Centro | Boscolo Circo Massimo",
-  description: "Cerchi una location esclusiva e mozzafiato? Boscolo Circo Massimo è la cornice perfetta per un ricevimento di matrimonio indimenticabile nel cuore di Roma, tra il Palatino e il Circo Massimo.",
-  keywords: "location matrimoni roma, dove sposarsi a roma, ricevimento matrimonio roma, location nozze roma centro, villa matrimoni roma, boscolo circo massimo matrimoni, location matrimoni palatino, terrazza panoramica matrimoni roma",
+  title: "Location per Matrimoni a Roma Centro | Un Borgo nel Palatino",
+  description: "Sogni di sposarti nel cuore della Capitale? Scopri un'esclusiva dimora storica con vista mozzafiato sul Circo Massimo e Palatino. Richiedi un preventivo.",
+  keywords: "location matrimoni roma, dove sposarsi a roma centro, villa matrimoni roma, ricevimento matrimonio roma, terrazza panoramica matrimoni roma",
+  openGraph: {
+    title: "Location per Matrimoni a Roma Centro",
+    description: "Un'esclusiva dimora storica, un vero borgo privato al Circo Massimo. Il palcoscenico perfetto per le tue nozze.",
+    url: "https://www.romeweddingvenue.com/it", 
+    siteName: "Rome Wedding Venue",
+    locale: "it_IT",
+    type: "website",
+  },
+  alternates: {
+    canonical: 'https://www.romeweddingvenue.com/it',
+    languages: {
+      'it-IT': 'https://www.romeweddingvenue.com/it',
+      'en-US': 'https://www.romeweddingvenue.com',
+    },
+  },
 };
 
 export default function Home() {
@@ -85,10 +102,10 @@ export default function Home() {
 
         <div className="relative z-10 text-center px-4 max-w-4xl flex flex-col items-center">
           <h2 className="text-white text-4xl md:text-5xl font-bold mb-6 tracking-tight drop-shadow-lg leading-tight">
-            Sposarsi con Vista sul Palatino
+            Sposarsi nel Palatino
           </h2>
           <p className="text-gray-200 text-lg md:text-xl leading-relaxed mb-10 drop-shadow-md">
-            La nostra <strong>terrazza panoramica per matrimoni</strong> offre una vista senza eguali direttamente sulle rovine imperiali. Un palcoscenico unico al mondo per incorniciare il tuo matrimonio nel centro storico.
+            La nostra <strong>Location per matrimoni</strong> offre un'esperienza senza eguali direttamente dentro le rovine imperiali. Un palcoscenico unico al mondo per incorniciare il tuo matrimonio nel centro storico.
           </p>
         </div>
       </section>
@@ -168,7 +185,7 @@ export default function Home() {
             "@type": "EventVenue",
             "name": "Boscolo Circo Massimo",
             "description": "Location mozzafiato per matrimoni e ricevimenti nuziali esclusivi nel centro di Roma, con vista sul Palatino e Circo Massimo.",
-            "url": "https://www.boscolocircomassimo.com",
+            "url": "https://www.romeweddingvenue.com/it",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Via dei Cerchi, 87",

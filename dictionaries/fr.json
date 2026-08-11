@@ -1,14 +1,17 @@
 {
   "seo": {
-    "title": "Lieu de Mariage de Luxe à Rome | Boscolo Circo Massimo",
-    "description": "Vous rêvez de vous marier en Italie? Le Boscolo Circo Massimo est le lieu de mariage le plus exclusif au cœur de la Rome antique.",
-    "keywords": "lieu de mariage rome, se marier à rome, mariage de luxe italie, villa mariage rome, organisation mariage rome"
+    "title": "Lieu de Mariage au Centre de Rome | Boscolo Circo Massimo sur le Mont Palatin",
+    "description": "Vous cherchez un lieu exclusif et à couper le souffle ? Boscolo Circo Massimo est le cadre parfait pour une réception de mariage au cœur de Rome.",
+    "keywords": "lieu mariage rome, où se marier à rome, réception mariage rome, villa mariage rome centre, lieu événement rome"
   },
   "nav": { "home": "ACCUEIL", "eventi": "ÉVÉNEMENTS", "museo": "MUSÉE", "showcooking": "SHOWCOOKING", "contatti": "CONTACT" },
-  "hero1": { "h1": "Votre Mariage Exclusif au Cœur de Rome", "p": "Découvrez la magie de célébrer le plus beau jour de votre vie là où Rome est née." },
-  "hero2": { "h2": "L'Art de la Réception Nuptiale", "p": "Des grands banquets aux spectaculaires showcookings en direct pour vos invités." },
-  "hero3": { "h2": "Se Marier avec Vue sur le Mont Palatin", "p": "Notre terrasse panoramique offre une vue imprenable sur les ruines impériales." },
-  "hero4": { "h2": "Une Villa Historique en Exclusivité", "p": "Vivez votre journée spéciale en toute intimité. Un lieu de luxe entièrement à votre disposition." },
-  "hero5": { "h2": "Cérémonie, Réception et Soirée", "p": "De l'échange des vœux jusqu'à la fête nocturne. Le romantisme absolu." },
-  "hero6": { "h2": "Un Rêve Éveillé", "p": "La coupe du gâteau de mariage sous le ciel étoilé de Rome.", "cta": "COMMENCEZ À RÊVER" }
+  "hero1": {
+    "h1": "Votre Mariage Exclusif au Centre de Rome",
+    "p": "Découvrez la magie d'organiser votre plus beau jour là où Rome est née. Entouré par le Circus Maximus et l'élégance intemporelle d'un lieu à couper le souffle."
+  },
+  "hero2": { "h2": "L'Art de la Réception de Mariage", "p": "Des grandioses banquets de mariage aux spectaculaires showcookings en direct, nous faisons de votre mariage un triomphe de goût et d'élégance." },
+  "hero3": { "h2": "Se Marier dans un Village sur le Mont Palatin", "p": "Notre Lieu offre une intimité inégalée, avec un hôtel attenant directement dans les ruines impériales." },
+  "hero4": { "h2": "Une Demeure Historique en Exclusivité", "p": "Vivez votre jour spécial en toute intimité. Avoir une structure de luxe entière à votre complète disposition." },
+  "hero5": { "h2": "Réception et Fête", "p": "De l'échange des vœux à la fête du soir jusqu'à la nuit de noces dans l'hôtel interne. Nous prenons soin de chaque détail de votre mariage au centre de Rome." },
+  "hero6": { "h2": "Un Rêve Éveillé", "p": "La coupe du gâteau de mariage entourée par la magie du Mont Palatin. La fin heureuse parfaite.", "cta": "COMMENCEZ À RÊVER" }
 }

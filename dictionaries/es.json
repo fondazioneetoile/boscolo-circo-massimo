@@ -1,14 +1,17 @@
 {
   "seo": {
-    "title": "Lugar Exclusivo para Bodas en Roma | Boscolo Circo Massimo",
-    "description": "¿Buscas casarte en Italia? Boscolo Circo Massimo es la villa perfecta para una boda de destino inolvidable en el centro de Roma.",
-    "keywords": "lugares para bodas en roma, casarse en roma, bodas de destino italia, villa para bodas roma, matrimonio exclusivo roma"
+    "title": "Lugar para Bodas en el Centro de Roma | Boscolo Circo Massimo en el Palatino",
+    "description": "¿Buscas un lugar exclusivo e impresionante? Boscolo Circo Massimo es el escenario perfecto para una recepción de bodas en el corazón de Roma.",
+    "keywords": "lugar bodas roma, donde casarse en roma, recepcion bodas roma, villa bodas roma centro, lugar eventos roma"
   },
   "nav": { "home": "INICIO", "eventi": "EVENTOS", "museo": "MUSEO", "showcooking": "SHOWCOOKING", "contatti": "CONTACTO" },
-  "hero1": { "h1": "Tu Boda Exclusiva en el Centro de Roma", "p": "Descubre la magia de organizar tu gran día donde nació Roma." },
-  "hero2": { "h2": "El Arte de la Recepción Nupcial", "p": "Deleita a tus invitados con una experiencia culinaria de primer nivel." },
-  "hero3": { "h2": "Casarse con Vistas al Palatino", "p": "Nuestra terraza panorámica ofrece una vista inigualable directamente sobre las ruinas." },
-  "hero4": { "h2": "Una Villa Histórica en Exclusividad", "p": "Vive tu día especial en total privacidad." },
-  "hero5": { "h2": "Ceremonia, Recepción y Fiesta", "p": "Desde el intercambio de votos hasta la fiesta nocturna en Roma." },
-  "hero6": { "h2": "Un Sueño Hecho Realidad", "p": "El corte del pastel de bodas envueltos por la magia de la ciudad eterna.", "cta": "EMPIEZA A SOÑAR" }
+  "hero1": {
+    "h1": "Tu Boda Exclusiva en el Centro de Roma",
+    "p": "Descubre la magia de organizar tu día más hermoso donde nació Roma. Rodeado por el Circo Máximo y la elegancia atemporal de un lugar impresionante."
+  },
+  "hero2": { "h2": "El Arte de la Recepción Nupcial", "p": "Desde grandiosos banquetes nupciales hasta espectaculares showcookings en vivo, hacemos de tu boda un triunfo de sabor y elegancia." },
+  "hero3": { "h2": "Casarse en un Pueblo en el Palatino", "p": "Nuestro Lugar ofrece una privacidad inigualable, con un hotel contiguo justo dentro de las ruinas imperiales." },
+  "hero4": { "h2": "Una Residencia Histórica Exclusiva", "p": "Vive tu día especial en total privacidad. Tener toda una estructura de lujo a tu completa disposición." },
+  "hero5": { "h2": "Recepción y Fiesta", "p": "Desde el intercambio de votos hasta la fiesta nocturna y la noche de bodas en el hotel interno. Cuidamos cada detalle de tu boda en el centro de Roma." },
+  "hero6": { "h2": "Un Sueño Hecho Realidad", "p": "El corte del pastel de bodas rodeado por la magia del Palatino. El final feliz perfecto.", "cta": "COMIENZA A SOÑAR" }
 }

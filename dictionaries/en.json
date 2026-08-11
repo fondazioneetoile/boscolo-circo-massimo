@@ -1,17 +1,17 @@
 {
   "seo": {
-    "title": "Luxury Destination Wedding Venue in Rome | Boscolo Circo Massimo",
-    "description": "Planning a destination wedding in Italy? Boscolo Circo Massimo is the most exclusive wedding venue and historical villa in the heart of Rome.",
-    "keywords": "destination wedding rome, luxury wedding venue rome, get married in italy, rome wedding reception, exclusive wedding villa rome"
+    "title": "Wedding Venue in Central Rome | Boscolo Circo Massimo on the Palatine Hill",
+    "description": "Looking for an exclusive and breathtaking venue? Boscolo Circo Massimo is the perfect setting for a wedding reception in the heart of Rome.",
+    "keywords": "rome wedding venue, where to get married in rome, rome wedding reception, central rome wedding villa, rome event venue"
   },
-  "nav": { "home": "HOME", "eventi": "EVENTS", "museo": "MUSEUM", "showcooking": "SHOWCOOKING", "contatti": "CONTACT" },
+  "nav": { "home": "HOME", "eventi": "EVENTS", "museo": "MUSEUM", "showcooking": "SHOWCOOKING", "contatti": "CONTACTS" },
   "hero1": {
-    "h1": "Your Exclusive Destination Wedding in Rome",
-    "p": "Discover the magic of celebrating your special day where Rome was born. Surrounded by timeless elegance and breathtaking views."
+    "h1": "Your Exclusive Wedding in Central Rome",
+    "p": "Discover the magic of planning your most beautiful day where Rome was born. Surrounded by the Circus Maximus and the timeless elegance of a breathtaking venue."
   },
-  "hero2": { "h2": "The Art of Wedding Receptions", "p": "Delight your guests with a world-class culinary experience, from grand wedding banquets to spectacular live showcooking." },
-  "hero3": { "h2": "Get Married overlooking the Palatine Hill", "p": "Our panoramic wedding terrace offers an unparalleled view directly over the Imperial ruins." },
-  "hero4": { "h2": "An Exclusive Historical Villa", "p": "Experience your special day in total privacy. A luxury venue entirely at your disposal." },
-  "hero5": { "h2": "Ceremony, Reception, and Party", "p": "From exchanging vows to the evening party. We take care of every detail of your luxury wedding in Rome." },
-  "hero6": { "h2": "A Waking Dream", "p": "Cutting the wedding cake surrounded by the magic of ancient Rome. The perfect happy ending.", "cta": "START DREAMING" }
+  "hero2": { "h2": "The Art of the Wedding Reception", "p": "From grand wedding banquets to spectacular live show cooking, we make your wedding a triumph of taste and elegance." },
+  "hero3": { "h2": "Getting Married in a Village on the Palatine Hill", "p": "Our Venue offers unparalleled privacy, with an adjoining hotel directly inside the imperial ruins." },
+  "hero4": { "h2": "An Exclusive Historical Residence", "p": "Experience your special day in total privacy. Having an entire luxury venue completely at your disposal." },
+  "hero5": { "h2": "Reception and Party", "p": "From the exchange of vows to the evening party, up to the wedding night in our internal hotel. We take care of every detail of your wedding in central Rome." },
+  "hero6": { "h2": "A Daydream Come True", "p": "The cutting of the wedding cake surrounded by the magic of the Palatine Hill. The perfect happy ending.", "cta": "START DREAMING" }
 }

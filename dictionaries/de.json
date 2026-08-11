@@ -1,14 +1,17 @@
 {
   "seo": {
-    "title": "Exklusive Hochzeitslocation in Rom | Boscolo Circo Massimo",
-    "description": "Planen Sie Ihre Hochzeit in Italien? Entdecken Sie die luxuriöseste Hochzeitslocation im Herzen Roms, mit Blick auf den Palatin.",
-    "keywords": "hochzeit in rom location, heiraten in rom, hochzeitslocation italien, exklusive hochzeit rom, heiraten in italien"
+    "title": "Hochzeitslocation im Zentrum von Rom | Boscolo Circo Massimo am Palatin",
+    "description": "Suchen Sie eine exklusive und atemberaubende Location? Das Boscolo Circo Massimo ist der perfekte Rahmen für eine Hochzeitsfeier im Herzen Roms.",
+    "keywords": "hochzeitslocation rom, heiraten in rom, hochzeitsfeier rom, hochzeitsvilla rom zentrum, eventlocation rom"
   },
-  "nav": { "home": "START", "eventi": "EVENTS", "museo": "MUSEUM", "showcooking": "SHOWCOOKING", "contatti": "KONTAKT" },
-  "hero1": { "h1": "Ihre Exklusive Traumhochzeit in Rom", "p": "Entdecken Sie die Magie, Ihren besonderen Tag dort zu feiern, wo Rom geboren wurde." },
-  "hero2": { "h2": "Die Kunst des Hochzeitsempfangs", "p": "Verwöhnen Sie Ihre Gäste mit grandiosen Hochzeitsbanketten und Live-Showcooking." },
-  "hero3": { "h2": "Heiraten mit Blick auf den Palatin", "p": "Unsere Panorama-Terrasse bietet einen unvergleichlichen Blick über die kaiserlichen Ruinen." },
-  "hero4": { "h2": "Eine Historische Villa Ganz Für Sie", "p": "Erleben Sie Ihren besonderen Tag in völliger Privatsphäre." },
-  "hero5": { "h2": "Zeremonie, Empfang und Party", "p": "Vom Eheversprechen bis zur Abendparty. Wir kümmern uns um jedes Detail." },
-  "hero6": { "h2": "Ein Wahrgewordener Traum", "p": "Der Anschnitt der Hochzeitstorte, umgeben von der Magie des antiken Roms.", "cta": "FANG AN ZU TRÄUMEN" }
+  "nav": { "home": "STARTSEITE", "eventi": "EVENTS", "museo": "MUSEUM", "showcooking": "SHOWCOOKING", "contatti": "KONTAKT" },
+  "hero1": {
+    "h1": "Ihre Exklusive Hochzeit im Zentrum von Rom",
+    "p": "Entdecken Sie den Zauber, Ihren schönsten Tag dort zu planen, wo Rom geboren wurde. Umgeben vom Circus Maximus und der zeitlosen Eleganz einer atemberaubenden Location."
+  },
+  "hero2": { "h2": "Die Kunst der Hochzeitsfeier", "p": "Von grandiosen Hochzeitsbanketten bis hin zu spektakulärem Live-Show-Cooking machen wir Ihre Hochzeit zu einem Triumph von Geschmack und Eleganz." },
+  "hero3": { "h2": "Heiraten in einem Dorf am Palatin", "p": "Unsere Location bietet unvergleichliche Privatsphäre mit einem angrenzenden Hotel direkt in den kaiserlichen Ruinen." },
+  "hero4": { "h2": "Eine Exklusive Historische Residenz", "p": "Erleben Sie Ihren besonderen Tag in völliger Privatsphäre. Eine gesamte Luxusstruktur steht Ihnen komplett zur Verfügung." },
+  "hero5": { "h2": "Empfang und Party", "p": "Vom Austausch der Gelübde über die abendliche Party bis hin zur Hochzeitsnacht im internen Hotel. Wir kümmern uns um jedes Detail Ihrer Hochzeit im Zentrum von Rom." },
+  "hero6": { "h2": "Ein Tagtraum wird wahr", "p": "Das Anschneiden der Hochzeitstorte umgeben von der Magie des Palatins. Das perfekte Happy End.", "cta": "BEGINNEN SIE ZU TRÄUMEN" }
 }
