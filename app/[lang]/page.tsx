@@ -1,26 +1,21 @@
 import { getDictionary, Locale } from '@/getDictionary';
-import Link from 'next/link'; // IMPORTANTE: Usiamo il Link di Next.js per la super velocità
+import Link from 'next/link';
 import { Metadata } from 'next';
 
 // =========================================
-// SUPER SCUDO SEO DINAMICO
+// SUPER SCUDO SEO DINAMICO (Fixato per Next.js 15)
 // =========================================
-export async function generateMetadata({ params: { lang } }: { params: { lang: Locale } }): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ lang: Locale }> }): Promise<Metadata> {
+  const resolvedParams = await params;
+  const lang = resolvedParams.lang;
   const dict = await getDictionary(lang);
   
-  // Definiamo l'URL base (l'inglese va sulla root, le altre nelle sottocartelle)
   const baseUrl = "https://www.romeweddingvenue.com";
   const urlPath = lang === 'en' ? '' : `/${lang}`;
   const fullUrl = `${baseUrl}${urlPath}`;
 
-  // Mappatura automatica delle localizzazioni per i social (Facebook, WhatsApp)
   const ogLocales: Record<string, string> = {
-    en: 'en_US',
-    it: 'it_IT',
-    de: 'de_DE',
-    fr: 'fr_FR',
-    es: 'es_ES',
-    ja: 'ja_JP'
+    en: 'en_US', it: 'it_IT', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', ja: 'ja_JP'
   };
 
   return {
@@ -35,7 +30,6 @@ export async function generateMetadata({ params: { lang } }: { params: { lang: L
       locale: ogLocales[lang] || 'en_US',
       type: "website",
     },
-    // IL VERO MOTORE GLOBALE: Hreflang automatico per tutte le 6 lingue!
     alternates: {
       canonical: fullUrl,
       languages: {
@@ -51,9 +45,11 @@ export async function generateMetadata({ params: { lang } }: { params: { lang: L
 }
 
 // =========================================
-// LA PAGINA
+// LA PAGINA (Fixata per Next.js 15)
 // =========================================
-export default async function Home({ params: { lang } }: { params: { lang: Locale } }) {
+export default async function Home({ params }: { params: Promise<{ lang: Locale }> }) {
+  const resolvedParams = await params;
+  const lang = resolvedParams.lang;
   const dict = await getDictionary(lang);
 
   return (
@@ -68,7 +64,7 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
 
         <header className="relative z-10 w-full flex items-center justify-between px-4 md:px-8 py-4 md:py-6">
           
-          {/* SELETTORE MULTILINGUA (Ottimizzato con Link) */}
+          {/* SELETTORE MULTILINGUA */}
           <div className="w-auto md:w-1/4 flex justify-start gap-2 md:gap-3 text-white/70 text-xs font-bold tracking-widest">
             <Link href="/it" className={`transition ${lang === 'it' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>IT</Link>
             <Link href="/en" className={`transition ${lang === 'en' ? 'text-orange-500 scale-110' : 'hover:text-white'}`}>EN</Link>
@@ -138,7 +134,7 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
         </div>
       </section>
 
-      {/* 6. SESTA HERO CONCLUSIVA (Con il Bottone!) */}
+      {/* 6. SESTA HERO CONCLUSIVA */}
       <section className="relative h-screen w-full flex items-center justify-center bg-cover bg-center bg-fixed border-t-4 border-orange-500" style={{ backgroundImage: "url('/sesta-hero.jpg')" }}>
         <div className="absolute inset-0 bg-black/50 z-0"></div>
         <div className="relative z-10 text-center px-4 max-w-4xl flex flex-col items-center">
@@ -152,9 +148,7 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
         </div>
       </section>
 
-      {/* =========================================
-          DATI STRUTTURATI JSON-LD (SEO DINAMICA)
-          ========================================= */}
+      {/* DATI STRUTTURATI */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
