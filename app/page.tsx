@@ -20,28 +20,24 @@ export default function Home() {
       >
         <div className="absolute inset-0 bg-black/50 z-0"></div>
 
-        {/* HEADER TRASPARENTE */}
-        <header className="relative z-10 w-full flex items-center justify-between px-8 py-6">
+        {/* HEADER TRASPARENTE RESPONSIVE */}
+        <header className="relative z-10 w-full flex items-center justify-between px-4 md:px-8 py-4 md:py-6">
           
-          {/* Sinistra: Spazio vuoto per mantenere centrato il Menu */}
-          <div className="w-1/4 flex justify-start"></div>
+          {/* 1. Spazio vuoto a sinistra (Nascosto su mobile, visibile su Desktop per centrare il logo) */}
+          <div className="hidden md:flex md:w-1/3"></div>
 
-          <nav className="w-2/4 flex items-center justify-center gap-10 text-white font-bold text-base tracking-widest">
-            <a href="#" className="text-orange-500 hover:text-white transition">HOME</a>
-            <a href="https://www.boscolocircomassimo.com/eventi/" className="hover:text-orange-500 transition">EVENTI</a>
-            
+          {/* 2. Logo (A sinistra su mobile, Centrato su Desktop) */}
+          <div className="flex w-auto md:w-1/3 justify-start md:justify-center">
             <img 
               src="/logo.png" 
               alt="Boscolo Circo Massimo, il Tuo Evento al Centro di Roma" 
-              className="h-24 mx-4" 
+              className="h-16 md:h-24" 
             />
-            
-            <a href="https://www.boscolocircomassimo.com/eventi-museo-garum/" className="hover:text-orange-500 transition">MUSEO</a>
-            <a href="https://www.boscolocircomassimo.com/showcooking/" className="hover:text-orange-500 transition">SHOWCOOKING</a>
-          </nav>
+          </div>
 
-          <div className="w-1/4 flex justify-end">
-            <a href="https://www.boscolocircomassimo.com/contatti/" className="bg-orange-500 text-white text-sm font-bold py-3 px-8 rounded-full hover:bg-orange-600 transition">
+          {/* 3. Pulsante Contatti (Sempre a destra) */}
+          <div className="flex w-auto md:w-1/3 justify-end">
+            <a href="https://www.boscolocircomassimo.com/contatti/" className="bg-orange-500 text-white text-xs md:text-sm font-bold py-2 px-5 md:py-3 md:px-8 rounded-full hover:bg-orange-600 transition">
               CONTATTI
             </a>
           </div>
